@@ -4,7 +4,7 @@ import Navbar from "./components/Navbar";
 import { useLocalStorage } from "./hooks/uselocalstorage";
 
 import Home from "./pages/Home";
-import Counter from "./pages/Counter";
+import Counter from "./pages/counter";
 import Todo from "./pages/Todo";
 import RegistrationCards from "./pages/RegistrationCards";
 import ProductCatalog from "./pages/ProductCatalog";
@@ -13,7 +13,7 @@ import Ecommerce from "./Features/Ecommerce/Ecommerce";
 import Quiz from "./pages/Quiz";
 import Temperature from "./pages/Temperature";
 import ShoppingCart from "./pages/ShoppingCart";
-import DashboardTabs from "./pages/DashboardTabs";
+import DashboardTabs from "./pages/DashBoardTabs";
 import Blog from "./Features/Blog/Blog";
 import NotFound from "./pages/NotFound";
 import UniversityPortal from "./Features/Portal/UniversityPortal";
